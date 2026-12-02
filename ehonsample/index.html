@@ -1,11 +1,57 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8">
-<title>「しあわせの木の実」サンプル</title>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=https://shiawasenokinomisample.my.canva.site/ehonsample">
-<link rel="canonical" href="https://shiawasenokinomisample.my.canva.site/ehonsample">
-<script>location.replace('https://shiawasenokinomisample.my.canva.site/ehonsample'+location.hash)</script>
-</head><body style="font-family:sans-serif;text-align:center;padding:40px">
-<p>試し読みページへ移動しています…</p>
-<p><a href="https://shiawasenokinomisample.my.canva.site/ehonsample">移動しない場合はこちら</a></p>
-</body></html>
+<title>「しあわせの木の実」試し読み｜しあわせの木の実 公式サイト</title>
+<meta name="description" content="絵本『しあわせの木の実』の試し読みページです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBF7EF;--beige:#F3ECDD;--green:#3F6B3A;--red:#C2382F;--ink:#41372d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans JP",sans-serif;line-height:1.8}
+header{padding:18px 20px;border-bottom:1px solid #e8dfcc;background:#fff}
+header a{color:var(--green);font-family:"Noto Serif JP",serif;font-weight:700;text-decoration:none;font-size:18px}
+h1{font-family:"Noto Serif JP",serif;text-align:center;font-size:clamp(1.4rem,4vw,2.2rem);margin:36px 16px 8px}
+.lead{text-align:center;margin:0 16px 28px;font-size:15px}
+.book{max-width:1100px;margin:0 auto;padding:0 16px 24px;display:grid;gap:28px}
+.spread{display:grid;grid-template-columns:1fr 1fr;background:#fff;box-shadow:0 10px 30px rgba(60,40,20,.12);border-radius:6px;overflow:hidden}
+.spread img{display:block;width:100%;height:auto}
+.spread img:first-child{border-right:1px solid #ddd}
+@media(max-width:700px){
+  .spread{grid-template-columns:1fr}
+  .spread img:first-child{border-right:0;border-bottom:1px solid #ddd}
+}
+.end{text-align:center;padding:24px 16px 56px}
+.end p{font-family:"Noto Serif JP",serif;font-size:clamp(1.1rem,3.5vw,1.5rem);margin:0 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.amazon{background:var(--red);color:#fff}
+.btn.rakuten{background:#fff;color:var(--red);border:2px solid var(--red)}
+.btn.home{background:#fff;color:var(--green);border:2px solid var(--green)}
+</style>
+</head>
+<body>
+<header><a href="/">しあわせの木の実</a></header>
+<h1>試し読み</h1>
+<p class="lead">絵本『しあわせの木の実』の最初のページをご覧いただけます。</p>
+<main class="book">
+  <div class="spread"><img src="p1a.jpg" alt="試し読み 1ページ目" width="1000" height="1000"><img src="p1b.jpg" alt="試し読み 2ページ目" width="996" height="1000" loading="lazy"></div>
+  <div class="spread"><img src="p2a.jpg" alt="試し読み 3ページ目" width="1000" height="1000" loading="lazy"><img src="p2b.jpg" alt="試し読み 4ページ目" width="996" height="1000" loading="lazy"></div>
+  <div class="spread"><img src="p3a.jpg" alt="試し読み 5ページ目" width="1000" height="1001" loading="lazy"><img src="p3b.jpg" alt="試し読み 6ページ目" width="996" height="1001" loading="lazy"></div>
+  <div class="spread"><img src="p4a.jpg" alt="試し読み 7ページ目" width="1000" height="995" loading="lazy"><img src="p4b.jpg" alt="試し読み 8ページ目" width="996" height="995" loading="lazy"></div>
+  <div class="spread"><img src="p5a.jpg" alt="試し読み 9ページ目" width="1000" height="1000" loading="lazy"><img src="p5b.jpg" alt="試し読み 10ページ目" width="996" height="1000" loading="lazy"></div>
+  <div class="spread"><img src="p6a.jpg" alt="試し読み 11ページ目" width="1000" height="1005" loading="lazy"><img src="p6b.jpg" alt="試し読み 12ページ目" width="996" height="1005" loading="lazy"></div>
+</main>
+<section class="end">
+  <p>続きは本編にてご覧ください</p>
+  <div class="btns">
+    <a class="btn amazon" href="https://www.amazon.co.jp/dp/428627568X" target="_blank" rel="noopener">Amazonで購入する</a>
+    <a class="btn rakuten" href="https://books.rakuten.co.jp/rb/18567651/" target="_blank" rel="noopener">楽天ブックスで購入する</a>
+    <a class="btn home" href="/">公式サイトにもどる</a>
+  </div>
+</section>
+</body>
+</html>
