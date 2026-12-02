@@ -624,5 +624,18 @@ document.querySelectorAll('a.yt-card').forEach(function(a){
   });
 });
 </script>
+<script>
+/* 動画を最初から埋め込んで、1回のタップで再生できるようにする */
+document.querySelectorAll('a.yt-card').forEach(function(a){
+  var m=a.href.match(/(?:v=|shorts\/)([\w-]{11})/); if(!m) return;
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+m[1]+'?playsinline=1&rel=0';
+  f.loading='lazy';
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+  f.title=a.getAttribute('aria-label')||'動画';
+  var d=document.createElement('div'); d.className=a.className; d.id=a.id; d.appendChild(f);
+  a.replaceWith(d);
+});
+</script>
 </body>
 </html>
